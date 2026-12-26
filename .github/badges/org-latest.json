@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "label": "Latest Org Push",
-  "message": "srsRAN_4G · 1w ago",
-  "color": "yellow",
+  "message": "O-RAN · today",
+  "color": "brightgreen",
   "namedLogo": "github",
   "logoColor": "white",
   "style": "for-the-badge"
