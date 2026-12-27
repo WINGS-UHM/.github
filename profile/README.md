@@ -29,13 +29,36 @@ Welcome to the ***Wireless Intelligent Networks for FutureG with Security (WINGS
 
 
 ## 🔬 Core Research Directions
-- Develop **trustworthy AI-native wireless systems** integrating communication, sensing, and intelligence  
-- Bridge **physical-layer security**, **ISAC (Integrated Sensing and Communication)**, and **edge learning at the RAN**  
-- Design and prototype **privacy-preserving and resilient AI-RAN / O-RAN architectures**  
-- Build **end-to-end experimental testbeds** for real-world validation of next-generation wireless systems  
-- Investigate **security against adaptive and generative AI-driven attacks** in wireless networks  
-- Enable **robust and secure operation of AI-native networks under adversarial conditions**  
-- Explore **intent-aware network control using Theory-of-Mind (ToM)-inspired agents**  
-- Advance **multi-stakeholder decision-making frameworks** for future AI-RAN ecosystems  
-- Focus on **practical, deployable solutions bridging theory, systems, and experimentation**
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/fa6-solid/tower-broadcast.svg?color=%233a9d7a" width="24" height="24" align="middle" alt="">&nbsp; AI-native wireless</h3>
+      <p>Develop trustworthy AI-native wireless systems integrating communication, sensing, and intelligence.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/fa6-solid/microchip.svg?color=%233a9d7a" width="24" height="24" align="middle" alt="">&nbsp; ISAC &amp; edge learning</h3>
+      <p>Bridge physical-layer security, ISAC (Integrated Sensing and Communication), and edge learning at the RAN.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/fa6-solid/network-wired.svg?color=%233a9d7a" width="24" height="24" align="middle" alt="">&nbsp; AI-RAN &amp; O-RAN</h3>
+      <p>Design and prototype privacy-preserving and resilient AI-RAN / O-RAN architectures.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/fa6-solid/shield-halved.svg?color=%233a9d7a" width="24" height="24" align="middle" alt="">&nbsp; Adversarial resilience</h3>
+      <p>Study how AI-native networks can operate securely and reliably under adaptive and generative AI-driven attacks.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/fa6-solid/brain.svg?color=%233a9d7a" width="24" height="24" align="middle" alt="">&nbsp; Intent-aware control</h3>
+      <p>Explore intent-aware control with Theory-of-Mind (ToM)-inspired agents and advance multi-stakeholder decision-making frameworks for AI-RAN.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://api.iconify.design/fa6-solid/flask.svg?color=%233a9d7a" width="24" height="24" align="middle" alt="">&nbsp; Testbeds &amp; deployment</h3>
+      <p>Build end-to-end testbeds that connect theory with experimentation and validate next-generation wireless systems for real-world deployment.</p>
+    </td>
+  </tr>
+</table>
